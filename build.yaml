@@ -1,6 +1,0 @@
----
-include:
-  - board: nice_nano
-    shield: parks_keypad_dongle
-  - board: nice_nano
-    shield: parks_keypad_peripheral
